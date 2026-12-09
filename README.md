@@ -20,7 +20,7 @@ Spam-Email-Detection/
 
 ## Screenshots
 ### Spam Prediction
-![Spam Result](screenshots/spam_result.png)
+![Spam Result](screenshots/spam_result.jpg)
 
 ### Not Spam (Ham) Prediction
-![Not Spam Result](screenshots/ham_result.png)
+![Not Spam Result](screenshots/ham_result.jpg)
