@@ -17,3 +17,10 @@ Spam-Email-Detection/
 ├── train_model.py     # Data preprocessing, training, and saving the model
 ├── requirements.txt   # Python dependencies
 └── .gitignore         # Ignored files and folders
+
+## Screenshots
+### Spam Prediction
+![Spam Result](screenshots/spam_result.png)
+
+### Not Spam (Ham) Prediction
+![Not Spam Result](screenshots/ham_result.png)
