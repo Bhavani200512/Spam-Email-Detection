@@ -18,9 +18,13 @@ Spam-Email-Detection/
 ├── requirements.txt   # Python dependencies
 └── .gitignore         # Ignored files and folders
 
-## Screenshots
-### Spam Prediction
-![Spam Result](screenshots/spam_result.jpg)
+## Application Screenshots
 
-### Not Spam (Ham) Prediction
-![Not Spam Result](screenshots/ham_result.jpg)
+### Home Page
+![Home Page](screenshots/home.jpg)
+
+### Spam Email Detection
+![Spam Output](screenshots/spam.jpg)
+
+### Not Spam Email Detection
+![Not Spam Output](screenshots/not_spam.jpg)
